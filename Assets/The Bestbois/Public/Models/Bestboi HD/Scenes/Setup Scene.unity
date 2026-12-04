@@ -230,9 +230,25 @@ PrefabInstance:
       value: 2022.3.6f1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: enableFaceTracking
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: useAllTrackingKeys
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.size
       value: 716
       objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingMeshes.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingMeshes.Array.data[0]
+      value: 
+      objectReference: {fileID: 376378783}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[1].hash
       value: -1291001443
@@ -5827,6 +5843,10 @@ PrefabInstance:
       value: Idle
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: baseAnimationLayers.Array.data[0].isDefault
       value: 1
       objectReference: {fileID: 0}
@@ -5847,8 +5867,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].setName
+      value: Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: customEyeLookSettings.eyelidsBlendshapes.Array.data[0]
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].setWeight
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: specialAnimationLayers.Array.data[0].animatorController
@@ -5857,6 +5885,526 @@ PrefabInstance:
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: specialAnimationLayers.Array.data[1].animatorController
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeNames.Array.size
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.size
+      value: 102
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.size
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[0]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[1]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[2]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[3]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[4]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[5]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[6]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[7]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[8]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[9]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[18]
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[20]
+      value: Brow_Down_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[21]
+      value: Brow_Down_L
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[24]
+      value: Brow_Up_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[25]
+      value: Brow_Up_L
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[32]
+      value: Mouth_PuffOut
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[34]
+      value: Mouth_Narrow
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[36]
+      value: AA
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[86]
+      value: Blep
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[10]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[11]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[12]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[13]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].visemeBlendshapeMultipliers.Array.data[14]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.size
+      value: 102
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[0]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[1]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[2]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[3]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[4]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[5]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[6]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[7]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[8]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[9]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[10]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[11]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[12]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[13]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[14]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[15]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[16]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[17]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[18]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[19]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[20]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[21]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[22]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[23]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[24]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[25]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[26]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[27]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[28]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[29]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[30]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[31]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[32]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[33]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[34]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[35]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[36]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[37]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[38]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[39]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[40]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[41]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[42]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[43]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[44]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[45]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[46]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[47]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[48]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[49]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[50]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[51]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[52]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[53]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[54]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[55]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[56]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[57]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[58]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[59]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[60]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[61]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[62]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[63]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[64]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[65]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[66]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[67]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[68]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[69]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[70]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[71]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[72]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[73]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[74]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[75]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[76]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[77]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[78]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[79]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[80]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[81]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[82]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[83]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[84]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[85]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[86]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[87]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[88]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[89]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[90]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[91]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[92]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[93]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[94]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[95]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[96]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[97]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[98]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[99]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[100]
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeMultipliers.Array.data[101]
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_Name
@@ -6239,6 +6787,11 @@ MonoBehaviour:
           id: c88edab7e520d774e8082bc203904dfc|Assets/The Bestbois/Public/Models/Bestboi
             HD/Animations/Controllers/Anims/FaceMood/Wink_R.anim
           objRef: {fileID: 7400000, guid: c88edab7e520d774e8082bc203904dfc, type: 2}
+--- !u!137 &376378783 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 3921698198405845541, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+  m_PrefabInstance: {fileID: 376378780}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &437285571
 GameObject:
   m_ObjectHideFlags: 0
@@ -6382,6 +6935,606 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: unityVersion
+      value: 2022.3.22f1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.size
+      value: 74
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[0].hash
+      value: 927871634
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[0].name
+      value: EarsMove
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[1].hash
+      value: 1042093977
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[1].name
+      value: TailMove
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[2].hash
+      value: 569593552
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[2].name
+      value: Face Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[3].hash
+      value: 800680332
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[3].name
+      value: ToesTree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[4].hash
+      value: -201866909
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[4].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[5].hash
+      value: -1336140998
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[5].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[6].hash
+      value: 250410073
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[6].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[7].hash
+      value: -158124953
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[7].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[8].hash
+      value: -1360604817
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[8].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[9].hash
+      value: -1952188462
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[9].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[10].hash
+      value: -789772511
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[10].name
+      value: Fist Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[11].hash
+      value: 2022898243
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[11].name
+      value: Thumbs Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[12].hash
+      value: -2086988596
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[12].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[13].hash
+      value: 1224025845
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[13].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[14].hash
+      value: 602528561
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[14].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[15].hash
+      value: -256764830
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[15].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[16].hash
+      value: -70311299
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[16].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[17].hash
+      value: -163198570
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[17].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[18].hash
+      value: 492301954
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[18].name
+      value: Fist Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[19].hash
+      value: -174198755
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[19].name
+      value: Thumbs Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[20].hash
+      value: -1963515926
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[20].name
+      value: Fist
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[21].hash
+      value: -1368897710
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[21].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[22].hash
+      value: 99779634
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[22].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[23].hash
+      value: 282634289
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[23].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[24].hash
+      value: 935782528
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[24].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[25].hash
+      value: 420425210
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[25].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[26].hash
+      value: 1949755150
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[26].name
+      value: Thumbs up
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[27].hash
+      value: 2108076675
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[27].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[28].hash
+      value: -998029940
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[28].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[29].hash
+      value: 2050206447
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[29].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[30].hash
+      value: 297357552
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[30].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[31].hash
+      value: -449848495
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[31].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[32].hash
+      value: -1652822560
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[32].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[33].hash
+      value: 1781153929
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[33].name
+      value: Fist
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[34].hash
+      value: -488267544
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[34].name
+      value: Thumbs up
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[35].hash
+      value: -1592414362
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[35].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[36].hash
+      value: -149560423
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[36].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[37].hash
+      value: 419902218
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[37].name
+      value: Death
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[38].hash
+      value: 1103928172
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[38].name
+      value: Ear scratch
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[39].hash
+      value: -1582540815
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[39].name
+      value: Happy hops
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[40].hash
+      value: -1931742824
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[40].name
+      value: Nod
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[41].hash
+      value: -779488169
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[41].name
+      value: Float and splat
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[42].hash
+      value: 962413785
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[42].name
+      value: seated_raise_hand-hold
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[43].hash
+      value: -710796399
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[43].name
+      value: vrc2_seated_point
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[44].hash
+      value: 1083353907
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[44].name
+      value: vrc2_seated_laugh
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[45].hash
+      value: -618450521
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[45].name
+      value: vrc2_seated_drum-loop
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[46].hash
+      value: 172075476
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[46].name
+      value: vrc2_seated_disbelief
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[47].hash
+      value: 1774229777
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[47].name
+      value: vrc2_seated_disapprove
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[48].hash
+      value: 1244035295
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[48].name
+      value: seated_clap-loop
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[49].hash
+      value: -604667415
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[49].name
+      value: seated_shake_fist
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[50].hash
+      value: 711312144
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[50].name
+      value: BlendOut Stand
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[51].hash
+      value: 1242512264
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[51].name
+      value: Prepare Standing
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[52].hash
+      value: -1439543933
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[52].name
+      value: WaitForActionOrAFK
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[53].hash
+      value: 1745884183
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[53].name
+      value: AFK
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[54].hash
+      value: 1323262204
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[54].name
+      value: BlendOut
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[55].hash
+      value: 877246816
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[55].name
+      value: Afk Init
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[56].hash
+      value: 1056010405
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[56].name
+      value: Restore Tracking (stand)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[57].hash
+      value: -916604327
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[57].name
+      value: Prepare Sitting
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[58].hash
+      value: 527979128
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[58].name
+      value: BlendOut Sit
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[59].hash
+      value: 378145609
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[59].name
+      value: Restore Tracking (sit)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[60].hash
+      value: -741837223
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[60].name
+      value: Sit
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[61].hash
+      value: -736909534
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[61].name
+      value: Emote 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[62].hash
+      value: 1152170675
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[62].name
+      value: Emote 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[63].hash
+      value: -1803457990
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[63].name
+      value: Splat (auto)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[64].hash
+      value: 158133491
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[64].name
+      value: Land (forced)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[65].hash
+      value: 390156271
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[65].name
+      value: Get up
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[66].hash
+      value: 1782304373
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[66].name
+      value: Float and land
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[67].hash
+      value: -11156850
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[67].name
+      value: Land (auto)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[68].hash
+      value: 316221916
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[68].name
+      value: getup_from_back
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[69].hash
+      value: -898578716
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[69].name
+      value: Face Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[70].hash
+      value: 328396770
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[70].name
+      value: Face Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[71].hash
+      value: -870767575
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[71].name
+      value: ClawsTree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[72].hash
+      value: -1763811596
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[72].name
+      value: ToesTree
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[73].hash
+      value: -1424999533
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: animationHashSet.Array.data[73].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702500, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: baseAnimationLayers.Array.data[0].isDefault
       value: 1
       objectReference: {fileID: 0}
@@ -6401,13 +7554,17 @@ PrefabInstance:
       propertyPath: customEyeLookSettings.eyelidsBlendshapes.Array.data[0]
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 2645441880111702501, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
+      propertyPath: blueprintId
+      value: avtr_f2ddc6ce-566f-41fd-b20b-7f9e214fe054
+      objectReference: {fileID: 0}
     - target: {fileID: 2915824084328832143, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: m_Name
       value: Bestboi HD Quest
       objectReference: {fileID: 0}
     - target: {fileID: 2915824084328832143, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3578923318059205041, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: ShowExcludedTransforms
@@ -6909,8 +8066,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 810064143}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.031744614, y: 0.93008137, z: -0.08281776, w: -0.35648587}
-  m_LocalPosition: {x: 0.9429109, y: 1.040907, z: 0.94461125}
+  m_LocalRotation: {x: -0.035891157, y: -0.96283925, z: 0.21278328, w: -0.16240603}
+  m_LocalPosition: {x: -0.99470663, y: 1.4702284, z: 1.5955377}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
