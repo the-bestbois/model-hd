@@ -31,7 +31,6 @@
 
 
 
-<!-- ABOUT THE PROJECT -->
 ## About The Project
 
 [![Product Name Screen Shot][product-screenshot]](https://github.com/the-bestbois/model-hd)
@@ -58,14 +57,24 @@ Additionally, you will need to add the following repositories to VCC/ALCOM:
 
 
 ### Installation
+#### Personal use
+
+1. Download the unitypackage file from the latest version in our [releases](https://github.com/the-bestbois/model-hd/releases) page
+2. Open VCC/ALCOM and create a new avatars project
+3. Click on "manage"
+4. Add the required packages listed above
+5. Open the project
+6. Import the unitypackage file
+
+#### Development
 
 1. Clone the repo
 ```sh
 git clone https://github.com/the-bestbois/model-hd.git
 ```
-3. Open VCC/ALCOM and add the cloned repo as an existing project
-4. Click on "manage"
-5. Add the required packages listed above
+2. Open VCC/ALCOM and add the cloned repo as an existing project
+3. Click on "manage"
+4. Add the required packages listed above
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -81,14 +90,13 @@ git clone https://github.com/the-bestbois/model-hd.git
 - [x] Simplify setup scene
 - [x] Fix and improve action layer
 - [x] Make gestures more modular
-- [ ] Make face tracking components modular
+- [ ] Implement VRChat's face tracking
 
 See the [open issues](https://github.com/the-bestbois/model-hd/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-<!-- CONTRIBUTING -->
 ## Contributing
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
@@ -113,7 +121,6 @@ Don't forget to give the project a star! Thanks again!
 
 
 
-<!-- LICENSE -->
 ## License
 
 Work in progress
@@ -122,7 +129,6 @@ Work in progress
 
 
 
-<!-- CONTACT -->
 ## Contact
 
 You can contact us through our [Discord Server](https://discord.com/invite/sRrXpyZ).
