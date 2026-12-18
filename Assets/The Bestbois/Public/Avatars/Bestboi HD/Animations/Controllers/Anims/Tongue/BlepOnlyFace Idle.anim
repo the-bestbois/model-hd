@@ -32,7 +32,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Blep_NoTongue
+    attribute: blendShape.Mouth_TongueOut_NoTongue
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -88,7 +88,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Blep_NoTongue
+    attribute: blendShape.Mouth_TongueOut_NoTongue
     path: Body
     classID: 137
     script: {fileID: 0}

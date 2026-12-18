@@ -89,7 +89,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Eyes_LowLid_R
+    attribute: blendShape.Eyes_LowLids_R
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -108,7 +108,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Eyes_TopLid_R
+    attribute: blendShape.Eyes_TopLids_R
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -127,7 +127,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Brow_Up_L
+    attribute: blendShape.Brows_Up_L
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -301,7 +301,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Eyes_LowLid_R
+    attribute: blendShape.Eyes_LowLids_R
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -320,7 +320,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Eyes_TopLid_R
+    attribute: blendShape.Eyes_TopLids_R
     path: Body
     classID: 137
     script: {fileID: 0}
@@ -339,7 +339,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: blendShape.Brow_Up_L
+    attribute: blendShape.Brows_Up_L
     path: Body
     classID: 137
     script: {fileID: 0}
