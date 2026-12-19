@@ -2822,9 +2822,250 @@ MonoBehaviour:
     position: {x: -0.000000003262983, y: -5.463519e-10, z: -0.000000004456743}
     rotation: {x: -0.0000010495008, y: 0.0000027328713, z: -0.0000032170035, w: -1.0000001}
   enableFaceTracking: 0
-  useAllTrackingKeys: 0
-  faceTrackingMeshes: []
-  faceTrackingBlendshapesSetList: []
+  useAllTrackingKeys: 1
+  faceTrackingMeshes:
+  - {fileID: 3921698198405845541}
+  faceTrackingBlendshapesSetList:
+  - setName: Default
+    setWeight: 1
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Brows_Down_R
+    - Brows_Down_L
+    - Brows_Up_R
+    - Brows_Up_L
+    - Eyes_Wide_R
+    - Eyes_Wide_L
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Mouth_PuffOut_R
+    - Mouth_PuffOut_L
+    - Mouth_Narrow_R
+    - Mouth_Narrow_L
+    - AA
+    - Jaw_Right
+    - Jaw_Left
+    - Jaw_Out
+    - Jaw_In
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Mouth_ShowTeeth_R
+    - Mouth_ShowTeeth_L
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Mouth_Smile_R
+    - Mouth_Smile_L
+    - 
+    - 
+    - Mouth_Frown_R
+    - Mouth_Frown_L
+    - Mouth_Wide_R
+    - Mouth_Wide_L
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Mouth_TongueOut
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
   faceTrackingParameterBehaviors: []
   visemeDampenMode: 0
   visemeDampenAmount: 0
