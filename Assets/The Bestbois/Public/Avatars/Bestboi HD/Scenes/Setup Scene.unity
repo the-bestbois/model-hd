@@ -5960,11 +5960,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[24]
-      value: 
+      value: Eyes_Wide_R
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[25]
-      value: 
+      value: Eyes_Wide_L
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[32]
@@ -5976,27 +5976,71 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[34]
-      value: Mouth_Narrow
+      value: Mouth_Narrow_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[35]
+      value: Mouth_Narrow_L
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[36]
       value: AA
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[37]
+      value: Jaw_Right
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[38]
+      value: Jaw_Left
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[39]
+      value: Jaw_Out
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[40]
+      value: Jaw_In
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[58]
-      value: Mouth_Smile_R
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[59]
-      value: Mouth_Smile_L
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[60]
-      value: Mouth_Frown_R
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[61]
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[70]
+      value: Mouth_Smile_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[71]
+      value: Mouth_Smile_L
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[74]
+      value: Mouth_Frown_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[75]
       value: Mouth_Frown_L
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[76]
+      value: Mouth_Wide_R
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[77]
+      value: Mouth_Wide_L
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: faceTrackingBlendshapesSetList.Array.data[0].faceTrackingBlendshapeNames.Array.data[86]
@@ -6488,7 +6532,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698198405845541, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_BlendShapeWeights.Array.data[4]
-      value: 10.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011663742540528829, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: ShowDebugInfo
