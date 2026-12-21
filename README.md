@@ -52,6 +52,7 @@ To open this project locally, you will need to install the following first:
 
 Additionally, you will need to add the following repositories to VCC/ALCOM:
 - [VRCFury](https://vrcfury.com/)
+- [D4rkAvatarOptimizer](https://github.com/d4rkc0d3r/d4rkAvatarOptimizer)
 - [Poiyomi Toon Shader](https://www.poiyomi.com/)
 - [Gesture Manager](https://github.com/BlackStartx/VRC-Gesture-Manager) (optional)
 
