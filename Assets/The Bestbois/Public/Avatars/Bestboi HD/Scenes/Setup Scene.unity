@@ -5959,7 +5959,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1498.0
+  vrcfuryVersion: 1.1557.0
   somethingIsBroken: 0
   config:
     features: []
@@ -7023,7 +7023,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3609564992959495308, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: m_BlendShapeWeights.Array.data[4]
-      value: 10.5
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7435676824116709191, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
@@ -7054,7 +7054,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1498.0
+  vrcfuryVersion: 1.1557.0
   somethingIsBroken: 0
   config:
     features: []
