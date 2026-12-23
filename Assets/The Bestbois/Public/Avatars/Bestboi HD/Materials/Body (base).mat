@@ -63,7 +63,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
-        m_Texture: {fileID: 2800000, guid: d78a60e5e8dc70c4ab9bae93e0bdb4c9, type: 3}
+        m_Texture: {fileID: 2800000, guid: f64df54c25c31331bba942a72a7a42d2, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
