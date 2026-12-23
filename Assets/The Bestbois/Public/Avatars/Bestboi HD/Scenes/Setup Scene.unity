@@ -5855,6 +5855,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].setWeight
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: specialAnimationLayers.Array.data[0].animatorController
       value: 
       objectReference: {fileID: 0}
@@ -5872,7 +5876,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920835, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: blueprintId
-      value: 
+      value: avtr_f2ddc6ce-566f-41fd-b20b-7f9e214fe054
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920894, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7007,7 +7011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2645441880111702501, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: blueprintId
-      value: avtr_f2ddc6ce-566f-41fd-b20b-7f9e214fe054
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2915824084328832143, guid: e876602fadc0c6b448775e86f1f92137, type: 3}
       propertyPath: m_Name
