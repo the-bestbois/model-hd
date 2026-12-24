@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
   m_Name: ExpressionMenu
   m_EditorClassIdentifier: 
-  Parameters: {fileID: 11400000, guid: 694cc50bdb7866c4e817f24e1f99764e, type: 2}
+  Parameters: {fileID: 11400000, guid: 8f5356820730341b59636e121e181dfe, type: 2}
   controls:
-  - name: BodyCtrls
+  - name: Body controls
     icon: {fileID: 0}
     type: 103
     parameter:

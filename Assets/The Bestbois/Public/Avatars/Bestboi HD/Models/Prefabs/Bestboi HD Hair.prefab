@@ -1226,7 +1226,7 @@ MonoBehaviour:
   baseAnimationLayers:
   - isEnabled: 0
     type: 0
-    animatorController: {fileID: 9100000, guid: bde5983a4f3eaa149ba18853e5bf4c4c, type: 2}
+    animatorController: {fileID: 9100000, guid: 31486938bee683240aa0bbe2b43e5f3a, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
@@ -3114,7 +3114,7 @@ MonoBehaviour:
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
         version: 3
-        name: BodyCtrls/Hair
+        name: Body controls/Hair
         state:
           actions:
           - rid: 2853719273170010114
@@ -3467,7 +3467,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: 1d8b9764bca476b45a5bb286f731b0c2|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Happy.anim
+            HD/Animations/Anims/FaceMood/Happy.anim
           objRef: {fileID: 7400000, guid: 1d8b9764bca476b45a5bb286f731b0c2, type: 2}
     - rid: 4480189316721278999
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3482,7 +3482,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: 53541caab02eec3469d5211f42430993|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/EyesClosed.anim
+            HD/Animations/Anims/FaceMood/EyesClosed.anim
           objRef: {fileID: 7400000, guid: 53541caab02eec3469d5211f42430993, type: 2}
     - rid: 4480189316721279000
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3497,7 +3497,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: 6e1514cda13a49844b49eb4f3633f1e2|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Surprised.anim
+            HD/Animations/Anims/FaceMood/Surprised.anim
           objRef: {fileID: 7400000, guid: 6e1514cda13a49844b49eb4f3633f1e2, type: 2}
     - rid: 4480189316721279001
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3512,7 +3512,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: b1eb00510d7259f4dbea3f4d74c380a3|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Squint.anim
+            HD/Animations/Anims/FaceMood/Squint.anim
           objRef: {fileID: 7400000, guid: b1eb00510d7259f4dbea3f4d74c380a3, type: 2}
     - rid: 4480189316721279002
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3527,7 +3527,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: bde89461c48fcae4fa672fb55fb54c6c|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Sad.anim
+            HD/Animations/Anims/FaceMood/Sad.anim
           objRef: {fileID: 7400000, guid: bde89461c48fcae4fa672fb55fb54c6c, type: 2}
     - rid: 4480189316721279003
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3542,7 +3542,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: 70a07794acd20d04195d84151ebe3473|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Angry.anim
+            HD/Animations/Anims/FaceMood/Angry.anim
           objRef: {fileID: 7400000, guid: 70a07794acd20d04195d84151ebe3473, type: 2}
     - rid: 4480189316721279004
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3557,7 +3557,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: f61cf3a379ca08b4a9796f791218f2ec|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Wink_L.anim
+            HD/Animations/Anims/FaceMood/Wink_L.anim
           objRef: {fileID: 7400000, guid: f61cf3a379ca08b4a9796f791218f2ec, type: 2}
     - rid: 4480189316721279006
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3572,7 +3572,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: 9aa29ff27d776674788e2243b4ee72f8|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/Tongue/BlepOnlyFace.anim
+            HD/Animations/Anims/Tongue/BlepOnlyFace.anim
           objRef: {fileID: 7400000, guid: 9aa29ff27d776674788e2243b4ee72f8, type: 2}
     - rid: 4480189316721279007
       type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
@@ -3587,7 +3587,7 @@ MonoBehaviour:
           fileID: 0
           guid: 
           id: c88edab7e520d774e8082bc203904dfc|Assets/The Bestbois/Public/Avatars/Bestboi
-            HD/Animations/Controllers/Anims/FaceMood/Wink_R.anim
+            HD/Animations/Anims/FaceMood/Wink_R.anim
           objRef: {fileID: 7400000, guid: c88edab7e520d774e8082bc203904dfc, type: 2}
 --- !u!1 &3921698197708919178
 GameObject:
