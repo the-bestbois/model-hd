@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: SubMenu_Customize_Head
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: ad13300edc625e35683e60c3174379d2, type: 2}
+  controls:
+  - name: Eyes size
+    icon: {fileID: 2800000, guid: 5216b1b48296ef345ad2d2ec43105bf0, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Eyes_size
+    labels: []
+  - name: Muzzle shape
+    icon: {fileID: 0}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Muzzle_shape
+    labels: []
+  - name: Muzzle length
+    icon: {fileID: 0}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Muzzle_length
+    labels: []
+  - name: Teeth size
+    icon: {fileID: 0}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Teeth_size
+    labels: []
+  - name: Teeth sharpness
+    icon: {fileID: 0}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Teeth_sharpness
+    labels: []
+  - name: Fangs
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: Teeth_fangs
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Teeth_fangs
+    labels: []
+  - name: Tongue shape
+    icon: {fileID: 0}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Tongue_shape
+    labels: []
+  - name: Forked tongue
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: Tongue_forked
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: Tongue_forked
+    labels: []

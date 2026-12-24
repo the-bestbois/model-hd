@@ -127,7 +127,7 @@ MonoBehaviour:
     saved: 0
     defaultValue: 0
     networkSynced: 1
-    bitWidth: 8
+    bitWidth: 4
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
@@ -136,7 +136,7 @@ MonoBehaviour:
     saved: 0
     defaultValue: 0
     networkSynced: 0
-    bitWidth: 8
+    bitWidth: 4
     useCustomLerpDuration: 0
     customLerpDuration: 0
-    flippedRepresentation: 0
+    flippedRepresentation: 1

@@ -1,0 +1,286 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1506855854, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: StateParameters_Customization
+  m_EditorClassIdentifier: 
+  isEmpty: 0
+  parameters:
+  - name: Fur
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 6
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Eyes_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muzzle_shape
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muzzle_length
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Teeth_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Teeth_sharpness
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Teeth_fangs
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: Tongue_shape
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Tongue_forked
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: Ears_round
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Ears_long
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Tail_long
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Tail_thick
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Belly_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Thigh_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Butt_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Waist_slim
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Fat
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Female
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muscle_abs
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muscle_back
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muscle_arms
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Muscle_legs
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Less_fluff
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: No_chest_fluff
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: Hand_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Pad_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Claw_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Digitigrade_up
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
+  - name: Foot_size
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 4
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 1
