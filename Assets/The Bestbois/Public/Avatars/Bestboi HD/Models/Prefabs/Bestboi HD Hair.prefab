@@ -2775,9 +2775,9 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerRingL:
     isMirrored: 1
-    state: 2
+    state: 1
     transform: {fileID: 0}
-    radius: 0
+    radius: 0.0005703985
     height: 0
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
@@ -2831,12 +2831,12 @@ MonoBehaviour:
     faceTrackingBlendshapeNames:
     - 
     - 
+    - lowerlid_right
+    - upperlid_right
     - 
     - 
-    - 
-    - 
-    - 
-    - 
+    - lowerlid_left
+    - upperlid_left
     - blink_right
     - blink_left
     - 
@@ -2935,11 +2935,11 @@ MonoBehaviour:
     - 1
     - 1
     - 1
+    - 0.5
     - 1
     - 1
     - 1
-    - 1
-    - 1
+    - 0.5
     - 1
     - 1
     - 1

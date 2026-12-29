@@ -217,11 +217,6 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
---- !u!137 &195515516 stripped
-SkinnedMeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 3921698198405845541, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-  m_PrefabInstance: {fileID: 376378780}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &376378780
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -291,8 +286,128 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.state
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_head.radius
+      value: 0.0010237988
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footL.radius
+      value: 0.00057039846
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.radius
+      value: 0.0005703983
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.radius
+      value: 0.0014057967
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_head.position.x
+      value: 4.5263744e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_head.position.y
+      value: 0.0012797198
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_head.position.z
+      value: -0.0000080158325
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.position.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.position.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.position.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.rotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.rotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.rotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_footR.rotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.position.x
+      value: 3.953135e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.position.y
+      value: -0.00010089994
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.position.z
+      value: -0.00020340785
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.rotation.x
+      value: 0.07905927
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_torso.rotation.z
+      value: 0.0000000037058938
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerRingR.state
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.size
       value: 84
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerRingR.height
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerRingR.radius
+      value: 0.0005703985
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.position.x
+      value: -0.0000000072614137
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.position.y
+      value: 0.0000000036716783
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.position.z
+      value: -6.888431e-10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.rotation.w
+      value: -1.0000001
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.rotation.x
+      value: -0.0000011948539
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.rotation.y
+      value: 0.000008187515
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: collider_fingerMiddleR.rotation.z
+      value: -0.000008569837
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[0].hash
@@ -5903,10 +6018,6 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: baseAnimationLayers.Array.data[0].animatorController
-      value: 
-      objectReference: {fileID: 9100000, guid: 31486938bee683240aa0bbe2b43e5f3a, type: 2}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: customEyeLookSettings.eyelidsBlendshapes.Array.data[0]
       value: 4
       objectReference: {fileID: 0}
@@ -6390,9 +6501,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       insertIndex: 7
       addedObject: {fileID: 376378782}
-    - targetCorrespondingSourceObject: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 376378798}
   m_SourcePrefab: {fileID: 100100000, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
 --- !u!1 &376378781 stripped
 GameObject:
@@ -6702,265 +6810,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3921698197638920894, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
   m_PrefabInstance: {fileID: 376378780}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &376378798
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 376378781}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 246455474a0d74a4291b3cedc896ebdf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  bonePaths:
-  - 
-  - Armature
-  - Armature/Hips
-  - Armature/Hips/Spine
-  - Armature/Hips/Spine/Chest
-  - Armature/Hips/Spine/Chest/Breast_L_Root
-  - Armature/Hips/Spine/Chest/Breast_L_Root/Breast_L_001
-  - Armature/Hips/Spine/Chest/Breast_R_Root
-  - Armature/Hips/Spine/Chest/Breast_R_Root/Breast_R_001
-  - Armature/Hips/Spine/Chest/Neck
-  - Armature/Hips/Spine/Chest/Neck/Head
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003/Ear_L_002
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003/Ear_L_002/Ear_L_001
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003/Ear_R_002
-  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003/Ear_R_002/Ear_R_001
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeBall_L
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeBall_R
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidBottom_L
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidBottom_R
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidTop_L
-  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidTop_R
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007/Tongue_008
-  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007/Tongue_008/Tongue_009
-  - Armature/Hips/Spine/Chest/Neck/Head/LeftEye
-  - Armature/Hips/Spine/Chest/Neck/Head/RightEye
-  - Armature/Hips/Spine/Chest/Neck/Head/BestBoi_Hair_1
-  - Armature/Hips/Spine/Chest/Shoulder_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L/Index_02_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L/Index_02_L/Index_02_L_end
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L/Middle_02_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L/Middle_02_L/Middle_02_L_end
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L/Ring2_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L/Ring2_L/Ring2_L_end
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Thumb_01_L
-  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Thumb_01_L/Thumb_02_L
-  - Armature/Hips/Spine/Chest/Shoulder_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R/Index_02_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R/Index_02_R/Index_02_R_end
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R/Middle_02_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R/Middle_02_R/Middle_02_R_end
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R/Ring2_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R/Ring2_R/Ring2_R_end
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Thumb_01_R
-  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Thumb_01_R/Thumb_02_R
-  - Armature/Hips/Tail_01
-  - Armature/Hips/Tail_01/Tail_005
-  - Armature/Hips/Tail_01/Tail_005/Tail_004
-  - Armature/Hips/Tail_01/Tail_005/Tail_004/Tail_003
-  - Armature/Hips/Tail_01/Tail_005/Tail_004/Tail_003/Tail_002
-  - Armature/Hips/Thigh_L
-  - Armature/Hips/Thigh_L/Shin_L
-  - Armature/Hips/Thigh_L/Shin_L/Foot_L
-  - Armature/Hips/Thigh_L/Shin_L/Foot_L/Foot_L_001
-  - Armature/Hips/Thigh_R
-  - Armature/Hips/Thigh_R/Shin_R
-  - Armature/Hips/Thigh_R/Shin_R/Foot_R
-  - Armature/Hips/Thigh_R/Shin_R/Foot_R/Foot_R_001
-  - Body
-  - PhysBones
-  - PhysBones/Ears
-  - PhysBones/Tail
-  - PhysBones/Tongue
-  - Customization menu
-  writeLockBones: 
-  showBones: 000000000300000004000000090000000a0000002700000028000000290000002a000000360000003700000038000000390000004a0000004b0000004c0000004d0000004e0000004f0000005000000051000000
-  foldoutBones: 0a0000004c00000036000000270000003100000038000000530000002c0000002b0000000500000041000000000000003e000000070000001c0000004f00000050000000390000002f0000004a0000000b000000190000003d0000003b0000002e00000037000000100000001e0000001100000032000000400000003a0000004300000003000000280000001a0000004e0000001f000000090000001b000000450000000d00000004000000020000004b00000021000000340000000100000020000000470000002a000000480000001d000000290000000c0000000f0000002200000046000000
-  mirrorBones: ffffffffffffffffffffffffffffffffffffffff07000000080000000500000006000000ffffffffffffffff0f0000001000000011000000120000000b0000000c0000000d0000000e000000140000001300000016000000150000001800000017000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff2500000024000000ffffffff360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f00000040000000410000004200000043000000440000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000ffffffffffffffffffffffffffffffffffffffff4e0000004f00000050000000510000004a0000004b0000004c0000004d000000ffffffffffffffffffffffffffffffffffffffffffffffff
-  mirrorBlendShape:
-  - renderer: {fileID: 195515516}
-    names:
-    - blink_left
-    - blink_right
-    - lowerlid_right
-    - lowerlid_left
-    - Brows_Up_R
-    - Brows_Up_L
-    - Brows_Down_R
-    - Brows_Down_L
-    - Eyes_TopLid_R
-    - Eyes_TopLid_L
-    - Eyes_LowLid_R
-    - Eyes_LowLid_L
-    - Eyes_Wide_R
-    - Eyes_Wide_L
-    - Mouth_Snarl_R
-    - Mouth_Snarl_L
-    - Mouth_PuffOut_R
-    - Mouth_PuffOut_L
-    - Mouth_Grinn_R
-    - Mouth_Grinn_L
-    - Mouth_Wide_R
-    - Mouth_Wide_L
-    - Mouth_Narrow_R
-    - Mouth_Narrow_L
-    - Mouth_Smile_R
-    - Mouth_Smile_L
-    - Mouth_Frown_R
-    - Mouth_Frown_L
-    - Mouth_ShowTeeth_R
-    - Mouth_ShowTeeth_L
-    - Jaw_Right
-    - Jaw_Left
-    mirrorNames:
-    - blink_right
-    - blink_left
-    - lowerlid_left
-    - lowerlid_right
-    - Brows_Up_L
-    - Brows_Up_R
-    - Brows_Down_L
-    - Brows_Down_R
-    - Eyes_TopLid_L
-    - Eyes_TopLid_R
-    - Eyes_LowLid_L
-    - Eyes_LowLid_R
-    - Eyes_Wide_L
-    - Eyes_Wide_R
-    - Mouth_Snarl_L
-    - Mouth_Snarl_R
-    - Mouth_PuffOut_L
-    - Mouth_PuffOut_R
-    - Mouth_Grinn_L
-    - Mouth_Grinn_R
-    - Mouth_Wide_L
-    - Mouth_Wide_R
-    - Mouth_Narrow_L
-    - Mouth_Narrow_R
-    - Mouth_Smile_L
-    - Mouth_Smile_R
-    - Mouth_Frown_L
-    - Mouth_Frown_R
-    - Mouth_ShowTeeth_L
-    - Mouth_ShowTeeth_R
-    - Jaw_Left
-    - Jaw_Right
-  animatorIkData:
-  - enable: 0
-    autoRotation: 0
-    linkType: 0
-    spaceType: 0
-    parent: {fileID: 0}
-    position: {x: 0, y: 0, z: 0}
-    rotation: {x: 0, y: 0, z: 0, w: 0}
-    headWeight: 1
-    eyesWeight: 0
-    enableShoulder: 0
-    shoulderSensitivityY: 0.8
-    shoulderSensitivityZ: 0.8
-    swivelRotation: 0
-    defaultSyncType: 0
-    writeFlags: 4294967295
-    parentPath: 
-  - enable: 0
-    autoRotation: 0
-    linkType: 0
-    spaceType: 0
-    parent: {fileID: 0}
-    position: {x: 0, y: 0, z: 0}
-    rotation: {x: 0, y: 0, z: 0, w: 0}
-    headWeight: 1
-    eyesWeight: 0
-    enableShoulder: 0
-    shoulderSensitivityY: 0.8
-    shoulderSensitivityZ: 0.8
-    swivelRotation: 0
-    defaultSyncType: 0
-    writeFlags: 4294967295
-    parentPath: 
-  - enable: 0
-    autoRotation: 0
-    linkType: 0
-    spaceType: 0
-    parent: {fileID: 0}
-    position: {x: 0, y: 0, z: 0}
-    rotation: {x: 0, y: 0, z: 0, w: 0}
-    headWeight: 1
-    eyesWeight: 0
-    enableShoulder: 0
-    shoulderSensitivityY: 0.8
-    shoulderSensitivityZ: 0.8
-    swivelRotation: 0
-    defaultSyncType: 0
-    writeFlags: 4294967295
-    parentPath: 
-  - enable: 0
-    autoRotation: 0
-    linkType: 0
-    spaceType: 0
-    parent: {fileID: 0}
-    position: {x: 0, y: 0, z: 0}
-    rotation: {x: 0, y: 0, z: 0, w: 0}
-    headWeight: 1
-    eyesWeight: 0
-    enableShoulder: 0
-    shoulderSensitivityY: 0.8
-    shoulderSensitivityZ: 0.8
-    swivelRotation: 0
-    defaultSyncType: 0
-    writeFlags: 4294967295
-    parentPath: 
-  - enable: 0
-    autoRotation: 0
-    linkType: 0
-    spaceType: 0
-    parent: {fileID: 0}
-    position: {x: 0, y: 0, z: 0}
-    rotation: {x: 0, y: 0, z: 0, w: 0}
-    headWeight: 1
-    eyesWeight: 0
-    enableShoulder: 0
-    shoulderSensitivityY: 0.8
-    shoulderSensitivityZ: 0.8
-    swivelRotation: 0
-    defaultSyncType: 0
-    writeFlags: 4294967295
-    parentPath: 
-  originalIkData: []
-  selectionData: []
-  lastSelectAnimationClip: {fileID: 7400000, guid: 2592dd26ba0e86b35840d27c5688303c, type: 2}
-  handPoseList: []
-  blendShapeList: []
 --- !u!1 &437285571
 GameObject:
   m_ObjectHideFlags: 0
