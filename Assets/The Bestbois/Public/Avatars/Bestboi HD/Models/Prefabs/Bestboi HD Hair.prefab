@@ -1179,7 +1179,7 @@ MonoBehaviour:
       linked: 0
       left: {x: 0.69099385, y: -0.07593224, z: 0.0785219, w: 0.7145601}
       right: {x: 0.69098926, y: -0.075980105, z: 0.07857125, w: 0.714554}
-    eyelidType: 2
+    eyelidType: 3
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -2837,16 +2837,16 @@ MonoBehaviour:
     - 
     - 
     - 
+    - blink_right
+    - blink_left
     - 
     - 
     - 
     - 
     - 
     - 
-    - 
-    - 
-    - 
-    - 
+    - Eyes_Wide_R
+    - Eyes_Wide_L
     - 
     - 
     - Brows_Down_R
@@ -2865,7 +2865,7 @@ MonoBehaviour:
     - Mouth_PuffOut_L
     - Mouth_Narrow_R
     - Mouth_Narrow_L
-    - AA
+    - Jaw_Open
     - Jaw_Right
     - Jaw_Left
     - Jaw_Out

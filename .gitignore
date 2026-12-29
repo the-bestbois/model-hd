@@ -122,3 +122,6 @@ InitTestScene*.unity*
 /[Pp]ackages/com.bestboiproject.*
 /[Pp]ackages/vrchat.blackstartx.gesture-manager
 /[Pp]ackages/d4rkpl4y3r.d4rkavataroptimizer
+
+# Other
+/[Aa]ssets/VeryAnimation*

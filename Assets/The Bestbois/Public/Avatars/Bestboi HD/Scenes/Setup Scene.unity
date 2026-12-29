@@ -217,6 +217,11 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+--- !u!137 &195515516 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 3921698198405845541, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+  m_PrefabInstance: {fileID: 376378780}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &376378780
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -225,9 +230,61 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.7496268e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.001633096
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.000073370466
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9902697
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.13916123
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.000000119209254
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197525703134, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0012112595
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.0000035556968
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9924623
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.12255035
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.000000104308114
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197616987539, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: unityVersion
-      value: 2022.3.6f1
+      value: 2022.3.22f1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: enableFaceTracking
@@ -235,203 +292,203 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.size
-      value: 74
+      value: 84
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[0].hash
-      value: 927871634
+      value: 1127303507
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[0].name
-      value: EarsMove
+      value: Prone
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[1].hash
-      value: 1042093977
+      value: -510014593
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[1].name
-      value: TailMove
+      value: Standing
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[2].hash
-      value: 569593552
+      value: 1277114970
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[2].name
-      value: Face Blend Tree
+      value: Crouching
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[3].hash
-      value: 800680332
+      value: -946967196
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[3].name
-      value: ToesTree
+      value: Supine
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[4].hash
-      value: -201866909
+      value: -1598418286
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[4].name
-      value: Idle
+      value: Short Fall
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[5].hash
-      value: -1336140998
+      value: -1937525046
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[5].name
-      value: Peace
+      value: Landed
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[6].hash
-      value: 250410073
+      value: 2085715311
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[6].name
-      value: Point
+      value: LongFall
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[7].hash
-      value: -158124953
+      value: -1363609842
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[7].name
-      value: Gun
+      value: RestoreTracking
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[8].hash
-      value: -1360604817
+      value: 267186620
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[8].name
-      value: RockNRoll
+      value: SmallHop
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[9].hash
-      value: -1952188462
+      value: 224256026
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[9].name
-      value: Open
+      value: RestoreToHop
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[10].hash
-      value: -789772511
+      value: 927871634
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[10].name
-      value: Fist Blend Tree
+      value: EarsMove
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[11].hash
-      value: 2022898243
+      value: 1042093977
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[11].name
-      value: Thumbs Up
+      value: TailMove
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[12].hash
-      value: -2086988596
+      value: 569593552
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[12].name
-      value: Idle
+      value: Face Blend Tree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[13].hash
-      value: 1224025845
+      value: 800680332
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[13].name
-      value: Point
+      value: ToesTree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[14].hash
-      value: 602528561
+      value: -201866909
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[14].name
-      value: RockNRoll
+      value: Idle
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[15].hash
-      value: -256764830
+      value: -1336140998
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[15].name
-      value: Gun
+      value: Peace
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[16].hash
-      value: -70311299
+      value: 250410073
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[16].name
-      value: Open
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[17].hash
-      value: -163198570
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[17].name
-      value: Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[18].hash
-      value: 492301954
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[18].name
-      value: Fist Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[19].hash
-      value: -174198755
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[19].name
-      value: Thumbs Up
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[20].hash
-      value: -1963515926
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[20].name
-      value: Fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[21].hash
-      value: -1368897710
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[21].name
       value: Point
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[22].hash
-      value: 99779634
+      propertyPath: animationHashSet.Array.data[17].hash
+      value: -158124953
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[22].name
+      propertyPath: animationHashSet.Array.data[17].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[18].hash
+      value: -1360604817
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[18].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[19].hash
+      value: -1952188462
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[19].name
       value: Open
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[20].hash
+      value: -789772511
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[20].name
+      value: Fist Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[21].hash
+      value: 2022898243
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[21].name
+      value: Thumbs Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[22].hash
+      value: -2086988596
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[22].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[23].hash
-      value: 282634289
+      value: 1224025845
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[23].name
-      value: Peace
+      value: Point
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[24].hash
-      value: 935782528
+      value: 602528561
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[24].name
@@ -439,7 +496,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[25].hash
-      value: 420425210
+      value: -256764830
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[25].name
@@ -447,468 +504,467 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[26].hash
-      value: 1949755150
+      value: -70311299
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[26].name
-      value: Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[27].hash
-      value: 2108076675
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[27].name
-      value: Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[28].hash
-      value: -998029940
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[28].name
-      value: Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[29].hash
-      value: 2050206447
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[29].name
-      value: Point
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[30].hash
-      value: 297357552
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[30].name
-      value: Gun
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[31].hash
-      value: -449848495
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[31].name
       value: Open
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[32].hash
-      value: -1652822560
+      propertyPath: animationHashSet.Array.data[27].hash
+      value: -163198570
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[32].name
-      value: Idle
+      propertyPath: animationHashSet.Array.data[27].name
+      value: Peace
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[33].hash
-      value: 1781153929
+      propertyPath: animationHashSet.Array.data[28].hash
+      value: 492301954
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[33].name
+      propertyPath: animationHashSet.Array.data[28].name
+      value: Fist Blend Tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[29].hash
+      value: -174198755
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[29].name
+      value: Thumbs Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[30].hash
+      value: -1963515926
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[30].name
       value: Fist
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[31].hash
+      value: -1368897710
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[31].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[32].hash
+      value: 99779634
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[32].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[33].hash
+      value: 282634289
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[33].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[34].hash
-      value: -488267544
+      value: 935782528
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[34].name
-      value: Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[35].hash
-      value: -1592414362
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[35].name
       value: RockNRoll
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[35].hash
+      value: 420425210
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[35].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[36].hash
-      value: -149560423
+      value: 1949755150
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[36].name
-      value: Idle
+      value: Thumbs up
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[37].hash
-      value: 419902218
+      value: 2108076675
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[37].name
-      value: Death
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[38].hash
-      value: 1103928172
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[38].name
-      value: Ear scratch
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[39].hash
-      value: -1582540815
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[39].name
-      value: Happy hops
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[40].hash
-      value: -1931742824
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[40].name
-      value: Nod
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[41].hash
-      value: -779488169
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[41].name
-      value: Float and splat
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[42].hash
-      value: 962413785
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[42].name
-      value: seated_raise_hand-hold
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[43].hash
-      value: -710796399
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[43].name
-      value: vrc2_seated_point
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[44].hash
-      value: 1083353907
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[44].name
-      value: vrc2_seated_laugh
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[45].hash
-      value: -618450521
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[45].name
-      value: vrc2_seated_drum-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[46].hash
-      value: 172075476
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[46].name
-      value: vrc2_seated_disbelief
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[47].hash
-      value: 1774229777
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[47].name
-      value: vrc2_seated_disapprove
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[48].hash
-      value: 1244035295
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[48].name
-      value: seated_clap-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[49].hash
-      value: -604667415
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[49].name
-      value: seated_shake_fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[50].hash
-      value: 711312144
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[50].name
-      value: BlendOut Stand
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[51].hash
-      value: 1242512264
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[51].name
-      value: Prepare Standing
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[52].hash
-      value: -1439543933
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[52].name
-      value: WaitForActionOrAFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[53].hash
-      value: 1745884183
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[53].name
-      value: AFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[54].hash
-      value: 1323262204
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[54].name
-      value: BlendOut
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[55].hash
-      value: 877246816
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[55].name
-      value: Afk Init
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[56].hash
-      value: 1056010405
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[56].name
-      value: Restore Tracking (stand)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[57].hash
-      value: -916604327
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[57].name
-      value: Prepare Sitting
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[58].hash
-      value: 527979128
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[58].name
-      value: BlendOut Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[59].hash
-      value: 378145609
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[59].name
-      value: Restore Tracking (sit)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[60].hash
-      value: -741837223
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[60].name
-      value: Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[61].hash
-      value: -736909534
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[61].name
-      value: Emote 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[62].hash
-      value: 1152170675
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[62].name
-      value: Emote 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[63].hash
-      value: -1803457990
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[63].name
-      value: Splat (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[64].hash
-      value: 158133491
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[64].name
-      value: Land (forced)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[65].hash
-      value: 390156271
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[65].name
-      value: Get up
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[66].hash
-      value: 1782304373
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[66].name
-      value: Float and land
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[67].hash
-      value: -11156850
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[67].name
-      value: Land (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[68].hash
-      value: 316221916
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[68].name
-      value: getup_from_back
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[69].hash
-      value: -898578716
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[69].name
-      value: Face Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[70].hash
-      value: 328396770
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[70].name
-      value: Face Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[71].hash
-      value: -870767575
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[71].name
-      value: ClawsTree
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[72].hash
-      value: -1763811596
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[72].name
-      value: ToesTree
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[73].hash
-      value: -1424999533
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: animationHashSet.Array.data[73].name
       value: Idle
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[38].hash
+      value: -998029940
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[38].name
+      value: Peace
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[39].hash
+      value: 2050206447
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[39].name
+      value: Point
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[40].hash
+      value: 297357552
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[40].name
+      value: Gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[41].hash
+      value: -449848495
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[41].name
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[42].hash
+      value: -1652822560
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[42].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[43].hash
+      value: 1781153929
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[43].name
+      value: Fist
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[44].hash
+      value: -488267544
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[44].name
+      value: Thumbs up
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[45].hash
+      value: -1592414362
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[45].name
+      value: RockNRoll
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[46].hash
+      value: -149560423
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[46].name
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[47].hash
+      value: 419902218
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[47].name
+      value: Death
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[48].hash
+      value: 1103928172
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[48].name
+      value: Ear scratch
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[49].hash
+      value: -1582540815
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[49].name
+      value: Happy hops
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[50].hash
+      value: -1931742824
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[50].name
+      value: Nod
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[51].hash
+      value: -779488169
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[51].name
+      value: Float and splat
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[52].hash
+      value: 962413785
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[52].name
+      value: seated_raise_hand-hold
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[53].hash
+      value: -710796399
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[53].name
+      value: vrc2_seated_point
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[54].hash
+      value: 1083353907
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[54].name
+      value: vrc2_seated_laugh
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[55].hash
+      value: -618450521
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[55].name
+      value: vrc2_seated_drum-loop
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[56].hash
+      value: 172075476
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[56].name
+      value: vrc2_seated_disbelief
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[57].hash
+      value: 1774229777
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[57].name
+      value: vrc2_seated_disapprove
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[58].hash
+      value: 1244035295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[58].name
+      value: seated_clap-loop
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[59].hash
+      value: -604667415
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[59].name
+      value: seated_shake_fist
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[60].hash
+      value: 711312144
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[60].name
+      value: BlendOut Stand
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[61].hash
+      value: 1242512264
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[61].name
+      value: Prepare Standing
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[62].hash
+      value: -1439543933
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[62].name
+      value: WaitForActionOrAFK
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[63].hash
+      value: 1745884183
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[63].name
+      value: AFK
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[64].hash
+      value: 1323262204
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[64].name
+      value: BlendOut
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[65].hash
+      value: 877246816
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[65].name
+      value: Afk Init
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[66].hash
+      value: 1056010405
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[66].name
+      value: Restore Tracking (stand)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[67].hash
+      value: -916604327
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[67].name
+      value: Prepare Sitting
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[68].hash
+      value: 527979128
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[68].name
+      value: BlendOut Sit
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[69].hash
+      value: 378145609
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[69].name
+      value: Restore Tracking (sit)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[70].hash
+      value: -741837223
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[70].name
+      value: Sit
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[71].hash
+      value: -736909534
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[71].name
+      value: Emote 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[72].hash
+      value: 1152170675
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[72].name
+      value: Emote 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[73].hash
+      value: -1803457990
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: animationHashSet.Array.data[73].name
+      value: Splat (auto)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[74].hash
-      value: -710421254
+      value: 158133491
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[74].name
-      value: Posing.Wait For An Action.Head Animate.Head Anim Scaling
+      value: Land (forced)
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[75].hash
-      value: -299536706
+      value: 390156271
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[75].name
-      value: Posing.Wait For An Action.Head Tracking.Head Tracking Crouch VR
+      value: Get up
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[76].hash
-      value: 339804574
+      value: 1782304373
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[76].name
-      value: Posing.Wait For An Action.Head Tracking.Head tracking Crouch Desktop
+      value: Float and land
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[77].hash
-      value: -1660975771
+      value: -11156850
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[77].name
-      value: Posing.Wait For An Action.Head Tracking.Head Tracking Stand
+      value: Land (auto)
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[78].hash
-      value: 1192543769
+      value: 316221916
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[78].name
-      value: Posing.Wait For An Action.Head Tracking.Head tracking Scaling
+      value: getup_from_back
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[79].hash
-      value: 1789962688
+      value: -898578716
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[79].name
-      value: Posing.Wait For An Action.InStation Crouch.Crouch Desktop InStation
+      value: Face Blend Tree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[80].hash
-      value: -1570988594
+      value: 328396770
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[80].name
-      value: Posing.Wait For An Action.InStation Crouch.Crouch Desktop InStation
-        Head
+      value: Face Blend Tree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[81].hash
-      value: -2111178065
+      value: -870767575
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[81].name
-      value: Posing.VRCEmote 203 -253.223.Left
+      value: ClawsTree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[82].hash
-      value: -1322095590
+      value: -1763811596
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[82].name
-      value: Posing.VRCEmote 203 -253.223.Right
+      value: ToesTree
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[83].hash
-      value: 1701066093
+      value: -1424999533
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[83].name
-      value: Posing.VRCEmote 203 -253.223.Left Init
+      value: Idle
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: animationHashSet.Array.data[84].hash
@@ -5832,7 +5888,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: baseAnimationLayers.Array.data[0].isDefault
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: baseAnimationLayers.Array.data[3].isDefault
@@ -5849,14 +5905,10 @@ PrefabInstance:
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: baseAnimationLayers.Array.data[0].animatorController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 9100000, guid: 31486938bee683240aa0bbe2b43e5f3a, type: 2}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: customEyeLookSettings.eyelidsBlendshapes.Array.data[0]
       value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: faceTrackingBlendshapesSetList.Array.data[0].setWeight
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: specialAnimationLayers.Array.data[0].animatorController
@@ -5864,10 +5916,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920832, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: specialAnimationLayers.Array.data[1].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3921698197638920833, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
-      propertyPath: m_Controller
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
@@ -5881,6 +5929,10 @@ PrefabInstance:
     - target: {fileID: 3921698197638920835, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: blueprintId
       value: avtr_f2ddc6ce-566f-41fd-b20b-7f9e214fe054
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197638920835, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: fallbackStatus
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3921698197638920894, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5921,6 +5973,78 @@ PrefabInstance:
     - target: {fileID: 3921698197638920894, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.5564483e-17
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00047329188
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.0981971e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0031321049
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197734488088, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197748259684, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.001113526
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197748259684, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.00009085215
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197748259684, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.57773453
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197748259684, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.43536428
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698197748259684, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.41551247
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198046290610, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.450594e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198046290610, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.003226442
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198046290610, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198046290610, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.2401484
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198046290610, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.6172191
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198082454228, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198082454228, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3921698198405845541, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -6034,10 +6158,214 @@ PrefabInstance:
       propertyPath: m_BlendShapeWeights.Array.data[66]
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.000000009983782
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0017121837
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0000000086240535
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.02440372
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.000025413927
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198492398099, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.016730504
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198676217720, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0012840386
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198676217720, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00068106275
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198676217720, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7210424
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198676217720, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0000028696375
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198676217720, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0000027418134
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0000000072503434
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0017121696
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00000000998379
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.024403896
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.000024706122
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198753356422, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.01673024
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00068571034
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.918298e-10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9998597
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.016754359
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198761488707, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
     - target: {fileID: 3921698198773886352, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 97ca595599c1a984db4faa021a5f4a9d, type: 2}
+    - target: {fileID: 3921698198932453151, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0012840386
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198932453151, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0000028695208
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698198932453151, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0000027418132
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.8497706e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00042158604
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.7252916e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.44721353
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.000000566244
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8944272
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199037155691, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000052154054
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.7592327e-12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00042158607
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.1175874e-10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.94868326
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.00000081956375
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199067302291, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00000053644175
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.4505783e-11
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.003226441
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5819198
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.29095966
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199190182950, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.33962098
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.00063316
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0011135184
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.00009085496
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.57773507
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.41551292
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921698199428267090, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.551389
+      objectReference: {fileID: 0}
     - target: {fileID: 9011663742540528829, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       propertyPath: ShowDebugInfo
       value: 1
@@ -6062,6 +6390,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
       insertIndex: 7
       addedObject: {fileID: 376378782}
+    - targetCorrespondingSourceObject: {fileID: 3921698197638920834, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 376378798}
   m_SourcePrefab: {fileID: 100100000, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
 --- !u!1 &376378781 stripped
 GameObject:
@@ -6371,6 +6702,265 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3921698197638920894, guid: 9ad78c670100baf4d8a99dc54cac06c1, type: 3}
   m_PrefabInstance: {fileID: 376378780}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &376378798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 376378781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 246455474a0d74a4291b3cedc896ebdf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bonePaths:
+  - 
+  - Armature
+  - Armature/Hips
+  - Armature/Hips/Spine
+  - Armature/Hips/Spine/Chest
+  - Armature/Hips/Spine/Chest/Breast_L_Root
+  - Armature/Hips/Spine/Chest/Breast_L_Root/Breast_L_001
+  - Armature/Hips/Spine/Chest/Breast_R_Root
+  - Armature/Hips/Spine/Chest/Breast_R_Root/Breast_R_001
+  - Armature/Hips/Spine/Chest/Neck
+  - Armature/Hips/Spine/Chest/Neck/Head
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003/Ear_L_002
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_L/Ear_L_003/Ear_L_002/Ear_L_001
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003/Ear_R_002
+  - Armature/Hips/Spine/Chest/Neck/Head/Ear_R/Ear_R_003/Ear_R_002/Ear_R_001
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeBall_L
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeBall_R
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidBottom_L
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidBottom_R
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidTop_L
+  - Armature/Hips/Spine/Chest/Neck/Head/EyeLidTop_R
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007/Tongue_008
+  - Armature/Hips/Spine/Chest/Neck/Head/Jaw/Tongue/Tongue_001/Tongue_002/Tongue_003/Tongue_004/Tongue_005/Tongue_006/Tongue_007/Tongue_008/Tongue_009
+  - Armature/Hips/Spine/Chest/Neck/Head/LeftEye
+  - Armature/Hips/Spine/Chest/Neck/Head/RightEye
+  - Armature/Hips/Spine/Chest/Neck/Head/BestBoi_Hair_1
+  - Armature/Hips/Spine/Chest/Shoulder_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L/Index_02_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Index_01_L/Index_02_L/Index_02_L_end
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L/Middle_02_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Middle_01_L/Middle_02_L/Middle_02_L_end
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L/Ring2_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Ring_L/Ring2_L/Ring2_L_end
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Thumb_01_L
+  - Armature/Hips/Spine/Chest/Shoulder_L/Arm_L/Forearm_L/Hand_L/Thumb_01_L/Thumb_02_L
+  - Armature/Hips/Spine/Chest/Shoulder_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R/Index_02_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Index_01_R/Index_02_R/Index_02_R_end
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R/Middle_02_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Middle_01_R/Middle_02_R/Middle_02_R_end
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R/Ring2_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Ring_R/Ring2_R/Ring2_R_end
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Thumb_01_R
+  - Armature/Hips/Spine/Chest/Shoulder_R/Arm_R/Forearm_R/Hand_R/Thumb_01_R/Thumb_02_R
+  - Armature/Hips/Tail_01
+  - Armature/Hips/Tail_01/Tail_005
+  - Armature/Hips/Tail_01/Tail_005/Tail_004
+  - Armature/Hips/Tail_01/Tail_005/Tail_004/Tail_003
+  - Armature/Hips/Tail_01/Tail_005/Tail_004/Tail_003/Tail_002
+  - Armature/Hips/Thigh_L
+  - Armature/Hips/Thigh_L/Shin_L
+  - Armature/Hips/Thigh_L/Shin_L/Foot_L
+  - Armature/Hips/Thigh_L/Shin_L/Foot_L/Foot_L_001
+  - Armature/Hips/Thigh_R
+  - Armature/Hips/Thigh_R/Shin_R
+  - Armature/Hips/Thigh_R/Shin_R/Foot_R
+  - Armature/Hips/Thigh_R/Shin_R/Foot_R/Foot_R_001
+  - Body
+  - PhysBones
+  - PhysBones/Ears
+  - PhysBones/Tail
+  - PhysBones/Tongue
+  - Customization menu
+  writeLockBones: 
+  showBones: 000000000300000004000000090000000a0000002700000028000000290000002a000000360000003700000038000000390000004a0000004b0000004c0000004d0000004e0000004f0000005000000051000000
+  foldoutBones: 0a0000004c00000036000000270000003100000038000000530000002c0000002b0000000500000041000000000000003e000000070000001c0000004f00000050000000390000002f0000004a0000000b000000190000003d0000003b0000002e00000037000000100000001e0000001100000032000000400000003a0000004300000003000000280000001a0000004e0000001f000000090000001b000000450000000d00000004000000020000004b00000021000000340000000100000020000000470000002a000000480000001d000000290000000c0000000f0000002200000046000000
+  mirrorBones: ffffffffffffffffffffffffffffffffffffffff07000000080000000500000006000000ffffffffffffffff0f0000001000000011000000120000000b0000000c0000000d0000000e000000140000001300000016000000150000001800000017000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff2500000024000000ffffffff360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f00000040000000410000004200000043000000440000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000ffffffffffffffffffffffffffffffffffffffff4e0000004f00000050000000510000004a0000004b0000004c0000004d000000ffffffffffffffffffffffffffffffffffffffffffffffff
+  mirrorBlendShape:
+  - renderer: {fileID: 195515516}
+    names:
+    - blink_left
+    - blink_right
+    - lowerlid_right
+    - lowerlid_left
+    - Brows_Up_R
+    - Brows_Up_L
+    - Brows_Down_R
+    - Brows_Down_L
+    - Eyes_TopLid_R
+    - Eyes_TopLid_L
+    - Eyes_LowLid_R
+    - Eyes_LowLid_L
+    - Eyes_Wide_R
+    - Eyes_Wide_L
+    - Mouth_Snarl_R
+    - Mouth_Snarl_L
+    - Mouth_PuffOut_R
+    - Mouth_PuffOut_L
+    - Mouth_Grinn_R
+    - Mouth_Grinn_L
+    - Mouth_Wide_R
+    - Mouth_Wide_L
+    - Mouth_Narrow_R
+    - Mouth_Narrow_L
+    - Mouth_Smile_R
+    - Mouth_Smile_L
+    - Mouth_Frown_R
+    - Mouth_Frown_L
+    - Mouth_ShowTeeth_R
+    - Mouth_ShowTeeth_L
+    - Jaw_Right
+    - Jaw_Left
+    mirrorNames:
+    - blink_right
+    - blink_left
+    - lowerlid_left
+    - lowerlid_right
+    - Brows_Up_L
+    - Brows_Up_R
+    - Brows_Down_L
+    - Brows_Down_R
+    - Eyes_TopLid_L
+    - Eyes_TopLid_R
+    - Eyes_LowLid_L
+    - Eyes_LowLid_R
+    - Eyes_Wide_L
+    - Eyes_Wide_R
+    - Mouth_Snarl_L
+    - Mouth_Snarl_R
+    - Mouth_PuffOut_L
+    - Mouth_PuffOut_R
+    - Mouth_Grinn_L
+    - Mouth_Grinn_R
+    - Mouth_Wide_L
+    - Mouth_Wide_R
+    - Mouth_Narrow_L
+    - Mouth_Narrow_R
+    - Mouth_Smile_L
+    - Mouth_Smile_R
+    - Mouth_Frown_L
+    - Mouth_Frown_R
+    - Mouth_ShowTeeth_L
+    - Mouth_ShowTeeth_R
+    - Jaw_Left
+    - Jaw_Right
+  animatorIkData:
+  - enable: 0
+    autoRotation: 0
+    linkType: 0
+    spaceType: 0
+    parent: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 0}
+    headWeight: 1
+    eyesWeight: 0
+    enableShoulder: 0
+    shoulderSensitivityY: 0.8
+    shoulderSensitivityZ: 0.8
+    swivelRotation: 0
+    defaultSyncType: 0
+    writeFlags: 4294967295
+    parentPath: 
+  - enable: 0
+    autoRotation: 0
+    linkType: 0
+    spaceType: 0
+    parent: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 0}
+    headWeight: 1
+    eyesWeight: 0
+    enableShoulder: 0
+    shoulderSensitivityY: 0.8
+    shoulderSensitivityZ: 0.8
+    swivelRotation: 0
+    defaultSyncType: 0
+    writeFlags: 4294967295
+    parentPath: 
+  - enable: 0
+    autoRotation: 0
+    linkType: 0
+    spaceType: 0
+    parent: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 0}
+    headWeight: 1
+    eyesWeight: 0
+    enableShoulder: 0
+    shoulderSensitivityY: 0.8
+    shoulderSensitivityZ: 0.8
+    swivelRotation: 0
+    defaultSyncType: 0
+    writeFlags: 4294967295
+    parentPath: 
+  - enable: 0
+    autoRotation: 0
+    linkType: 0
+    spaceType: 0
+    parent: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 0}
+    headWeight: 1
+    eyesWeight: 0
+    enableShoulder: 0
+    shoulderSensitivityY: 0.8
+    shoulderSensitivityZ: 0.8
+    swivelRotation: 0
+    defaultSyncType: 0
+    writeFlags: 4294967295
+    parentPath: 
+  - enable: 0
+    autoRotation: 0
+    linkType: 0
+    spaceType: 0
+    parent: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 0}
+    headWeight: 1
+    eyesWeight: 0
+    enableShoulder: 0
+    shoulderSensitivityY: 0.8
+    shoulderSensitivityZ: 0.8
+    swivelRotation: 0
+    defaultSyncType: 0
+    writeFlags: 4294967295
+    parentPath: 
+  originalIkData: []
+  selectionData: []
+  lastSelectAnimationClip: {fileID: 7400000, guid: 2592dd26ba0e86b35840d27c5688303c, type: 2}
+  handPoseList: []
+  blendShapeList: []
 --- !u!1 &437285571
 GameObject:
   m_ObjectHideFlags: 0
